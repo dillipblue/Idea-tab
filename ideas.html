@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ideas</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2>IdeaHub</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="ideas.html">Ideas</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h1>💡 Share Your Idea</h1>
+
+    <div class="add-idea">
+        <input type="text" id="title" placeholder="Idea title">
+
+        <select id="category">
+            <option value="Business">Business</option>
+            <option value="Technology">Technology</option>
+            <option value="School">School</option>
+            <option value="Creative">Creative</option>
+        </select>
+
+        <textarea id="desc" placeholder="Describe your idea..."></textarea>
+        <button onclick="addIdea()">Post Idea</button>
+    </div>
+
+    <h2>Ideas</h2>
+    <div id="ideas-container"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

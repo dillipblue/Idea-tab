@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #020617;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #38bdf8;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* MAIN */
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* INPUT */
+.add-idea input,
+.add-idea textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+/* BUTTON */
+button {
+    background: #38bdf8;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+/* IDEA CARD */
+.idea-card {
+    background: #1e293b;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.idea-card:hover {
+    transform: scale(1.02);
+}
+
+/* BUTTON TYPES */
+.like-btn {
+    background: #f43f5e;
+}
+
+.delete-btn {
+    background: #ef4444;
+}
+
+/* COMMENTS */
+.comments {
+    margin-top: 10px;
+    padding: 10px;
+    background: #0f172a;
+    border-radius: 5px;
+}
+
+.comments p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
